@@ -1,0 +1,1 @@
+284 (column, scope, build order) combinations tested at every start word 0-100000; 0 hits.
