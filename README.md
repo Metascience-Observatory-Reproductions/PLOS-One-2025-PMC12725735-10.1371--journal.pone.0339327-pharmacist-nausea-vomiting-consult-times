@@ -11,6 +11,10 @@
 Al Kubaisi K., Abdel-Qader D. H., Al Mazrouei N., Abduelkarem A. R., Dallal Bashi Y. H., Shara M. A. "Assessing community pharmacists’ responses to pregnancy-related nausea and vomiting: A national simulated patient study in Jordan." *PLOS One* 2025; 20(12): e0339327, published 23 December 2025.
 [doi:10.1371/journal.pone.0339327](https://doi.org/10.1371/journal.pone.0339327) · [Europe PMC](https://europepmc.org/article/PMC/PMC12725735).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The paper is a cross-sectional "simulated patient" study: two trained actors (SPs) visited 380 community pharmacies in Jordan and recorded what the pharmacist did. "Simulated" refers to these actors, not to the data. The supplementary file is listed as "S1 File Anonymized Dataset. (XLSX)"; the Data Availability statement reads "All relevant data are within the paper and its Supporting information files." `s1_file.csv` is the sheet "Raw Data" transcribed (380 rows × 32 columns, plus `Row`, the spreadsheet row number).
@@ -168,7 +172,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "The author(s) received no specific funding for this work."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
